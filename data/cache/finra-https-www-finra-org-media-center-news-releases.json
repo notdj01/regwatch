@@ -1,0 +1,111 @@
+{
+  "source": {
+    "regulator": "FINRA",
+    "feed_type": "HTML",
+    "url": "https://www.finra.org/media-center/news-releases",
+    "jurisdiction": "US"
+  },
+  "cached_at": "2026-05-10T18:44:18.991304+00:00",
+  "items": [
+    {
+      "title": "About Us",
+      "date": "2026-05-10T18:44:18.990557+00:00",
+      "url": "https://www.finra.org/about",
+      "body_snippet": "About Us",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990579+00:00"
+    },
+    {
+      "title": "Careers",
+      "date": "2026-05-10T18:44:18.990631+00:00",
+      "url": "https://www.finra.org/careers",
+      "body_snippet": "Careers",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990635+00:00"
+    },
+    {
+      "title": "BrokerCheck",
+      "date": "2026-05-10T18:44:18.990676+00:00",
+      "url": "https://brokercheck.finra.org",
+      "body_snippet": "BrokerCheck",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990678+00:00"
+    },
+    {
+      "title": "Data",
+      "date": "2026-05-10T18:44:18.990714+00:00",
+      "url": "https://www.finra.org/finra-data",
+      "body_snippet": "Data",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990716+00:00"
+    },
+    {
+      "title": "Media Center",
+      "date": "2026-05-10T18:44:18.990749+00:00",
+      "url": "https://www.finra.org/media-center",
+      "body_snippet": "Media Center",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990752+00:00"
+    },
+    {
+      "title": "For Firms",
+      "date": "2026-05-10T18:44:18.990785+00:00",
+      "url": "https://www.finra.org/member-firm-hub",
+      "body_snippet": "For Firms",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990788+00:00"
+    },
+    {
+      "title": "Rules & Guidance",
+      "date": "2026-05-10T18:44:18.990859+00:00",
+      "url": "https://www.finra.org/rules-guidance",
+      "body_snippet": "Rules & Guidance R&G Section 1 FINRA Manual Updates Interpreting the Rules Notices Guidance Frequently Asked Questions Key Topics Interpretive Questions R&G Section 2 The Rulemaking Process Rule Filings Rule Filing Status Report Requests for Comments Regulatory Policy Agenda Rulebook Consolidation R&G Section 3 Adjudications & Decisions National Adjudicatory Council (NAC) Office of Hearing Officers (OHO) R&G Section 4 Enforcement Disciplinary Actions Online Monthly Disciplinary Actions Sanction ",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990862+00:00"
+    },
+    {
+      "title": "R&G Section 1",
+      "date": "2026-05-10T18:44:18.990924+00:00",
+      "url": "https://www.finra.org/rules-guidance",
+      "body_snippet": "R&G Section 1 FINRA Manual Updates Interpreting the Rules Notices Guidance Frequently Asked Questions Key Topics Interpretive Questions R&G Section 2 The Rulemaking Process Rule Filings Rule Filing Status Report Requests for Comments Regulatory Policy Agenda Rulebook Consolidation R&G Section 3 Adjudications & Decisions National Adjudicatory Council (NAC) Office of Hearing Officers (OHO) R&G Section 4 Enforcement Disciplinary Actions Online Monthly Disciplinary Actions Sanction Guidelines Indivi",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990926+00:00"
+    },
+    {
+      "title": "R&G Section 1",
+      "date": "2026-05-10T18:44:18.990964+00:00",
+      "url": "https://www.finra.org/rules-guidance",
+      "body_snippet": "R&G Section 1 FINRA Manual Updates Interpreting the Rules Notices Guidance Frequently Asked Questions Key Topics Interpretive Questions",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.990966+00:00"
+    },
+    {
+      "title": "FINRA Manual",
+      "date": "2026-05-10T18:44:18.991001+00:00",
+      "url": "https://www.finra.org/rules-guidance/finra-manual",
+      "body_snippet": "FINRA Manual Updates",
+      "regulator": "FINRA",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.991003+00:00"
+    }
+  ]
+}

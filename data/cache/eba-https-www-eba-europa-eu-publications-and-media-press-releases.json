@@ -1,0 +1,111 @@
+{
+  "source": {
+    "regulator": "EBA",
+    "feed_type": "HTML",
+    "url": "https://www.eba.europa.eu/publications-and-media/press-releases",
+    "jurisdiction": "EU"
+  },
+  "cached_at": "2026-05-10T18:44:18.839068+00:00",
+  "items": [
+    {
+      "title": "Extranet",
+      "date": "2026-05-10T18:44:18.837833+00:00",
+      "url": "https://www.eba.europa.eu/extranet",
+      "body_snippet": "Extranet",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.837864+00:00"
+    },
+    {
+      "title": "Log in",
+      "date": "2026-05-10T18:44:18.838022+00:00",
+      "url": "https://www.eba.europa.eu/user/login",
+      "body_snippet": "Log in",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838038+00:00"
+    },
+    {
+      "title": "About us",
+      "date": "2026-05-10T18:44:18.838240+00:00",
+      "url": "https://www.eba.europa.eu/about-us",
+      "body_snippet": "About us Back About us The EBA is an independent EU Authority. We play a key role in safeguarding the integrity and robustness of the EU banking sector to support financial stability in the EU. Learn more Mission, values and tasks Organisation and governance Governance structure and decision making EBA within the EU institutional framework Internal organisation Accountability Legal and policy framework EBA regulation and institutional framework Compliance with EBA regulatory products Sustainable",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838245+00:00"
+    },
+    {
+      "title": "Mission, values and tasks",
+      "date": "2026-05-10T18:44:18.838324+00:00",
+      "url": "https://www.eba.europa.eu/about-us/mission-values-and-tasks",
+      "body_snippet": "Mission, values and tasks Organisation and governance Governance structure and decision making EBA within the EU institutional framework Internal organisation Accountability Legal and policy framework EBA regulation and institutional framework Compliance with EBA regulatory products",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838328+00:00"
+    },
+    {
+      "title": "Mission, values and tasks",
+      "date": "2026-05-10T18:44:18.838371+00:00",
+      "url": "https://www.eba.europa.eu/about-us/mission-values-and-tasks",
+      "body_snippet": "Mission, values and tasks",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838375+00:00"
+    },
+    {
+      "title": "Organisation and governance",
+      "date": "2026-05-10T18:44:18.838423+00:00",
+      "url": "https://www.eba.europa.eu/about-us/organisation-and-governance",
+      "body_snippet": "Organisation and governance Governance structure and decision making EBA within the EU institutional framework Internal organisation Accountability",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838426+00:00"
+    },
+    {
+      "title": "Governance structure and decision making",
+      "date": "2026-05-10T18:44:18.838467+00:00",
+      "url": "https://www.eba.europa.eu/about-us/organisation-and-governance/governance-structure-and-decision-making",
+      "body_snippet": "Governance structure and decision making",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838470+00:00"
+    },
+    {
+      "title": "EBA within the EU institutional framework",
+      "date": "2026-05-10T18:44:18.838504+00:00",
+      "url": "https://www.eba.europa.eu/about-us/organisation-and-governance/eba-within-eu-institutional-framework",
+      "body_snippet": "EBA within the EU institutional framework",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838506+00:00"
+    },
+    {
+      "title": "Internal organisation",
+      "date": "2026-05-10T18:44:18.838595+00:00",
+      "url": "https://www.eba.europa.eu/about-us/organisation-and-governance/internal-organisation",
+      "body_snippet": "Internal organisation",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838606+00:00"
+    },
+    {
+      "title": "Accountability",
+      "date": "2026-05-10T18:44:18.838682+00:00",
+      "url": "https://www.eba.europa.eu/about-us/organisation-and-governance/accountability",
+      "body_snippet": "Accountability",
+      "regulator": "EBA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.838685+00:00"
+    }
+  ]
+}

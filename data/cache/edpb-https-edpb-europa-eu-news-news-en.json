@@ -1,0 +1,111 @@
+{
+  "source": {
+    "regulator": "EDPB",
+    "feed_type": "HTML",
+    "url": "https://edpb.europa.eu/news/news_en",
+    "jurisdiction": "EU"
+  },
+  "cached_at": "2026-05-10T18:44:18.587534+00:00",
+  "items": [
+    {
+      "title": "BG \u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438",
+      "date": "2026-05-10T18:44:18.586753+00:00",
+      "url": "https://edpb.europa.eu/news/news_bg",
+      "body_snippet": "BG \u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.586777+00:00"
+    },
+    {
+      "title": "CS \u010ce\u0161tina",
+      "date": "2026-05-10T18:44:18.586853+00:00",
+      "url": "https://edpb.europa.eu/news/news_cs",
+      "body_snippet": "CS \u010ce\u0161tina",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.586856+00:00"
+    },
+    {
+      "title": "DA Dansk",
+      "date": "2026-05-10T18:44:18.586899+00:00",
+      "url": "https://edpb.europa.eu/news/news_da",
+      "body_snippet": "DA Dansk",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.586902+00:00"
+    },
+    {
+      "title": "DE Deutsch",
+      "date": "2026-05-10T18:44:18.586936+00:00",
+      "url": "https://edpb.europa.eu/news/news_de",
+      "body_snippet": "DE Deutsch",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.586938+00:00"
+    },
+    {
+      "title": "EL \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+      "date": "2026-05-10T18:44:18.586970+00:00",
+      "url": "https://edpb.europa.eu/news/news_el",
+      "body_snippet": "EL \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.586972+00:00"
+    },
+    {
+      "title": "ES Espa\u00f1ol",
+      "date": "2026-05-10T18:44:18.587016+00:00",
+      "url": "https://edpb.europa.eu/news/news_es",
+      "body_snippet": "ES Espa\u00f1ol",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.587073+00:00"
+    },
+    {
+      "title": "ET Eesti",
+      "date": "2026-05-10T18:44:18.587114+00:00",
+      "url": "https://edpb.europa.eu/news/news_et",
+      "body_snippet": "ET Eesti",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.587116+00:00"
+    },
+    {
+      "title": "FI Suomi",
+      "date": "2026-05-10T18:44:18.587152+00:00",
+      "url": "https://edpb.europa.eu/news/news_fi",
+      "body_snippet": "FI Suomi",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.587155+00:00"
+    },
+    {
+      "title": "FR Fran\u00e7ais",
+      "date": "2026-05-10T18:44:18.587184+00:00",
+      "url": "https://edpb.europa.eu/news/news_fr",
+      "body_snippet": "FR Fran\u00e7ais",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.587186+00:00"
+    },
+    {
+      "title": "GA Gaeilge",
+      "date": "2026-05-10T18:44:18.587217+00:00",
+      "url": "https://edpb.europa.eu/news/news_ga",
+      "body_snippet": "GA Gaeilge",
+      "regulator": "EDPB",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.587218+00:00"
+    }
+  ]
+}

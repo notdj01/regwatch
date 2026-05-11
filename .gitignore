@@ -1,0 +1,12 @@
+node_modules/
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+data/regwatch.sqlite3
+data/*.json
+backend/data/*.json
+backend/data/*.sqlite3
+.DS_Store

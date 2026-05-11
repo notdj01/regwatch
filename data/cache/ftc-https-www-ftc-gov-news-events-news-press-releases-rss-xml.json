@@ -1,0 +1,111 @@
+{
+  "source": {
+    "regulator": "FTC",
+    "feed_type": "RSS",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/rss.xml",
+    "jurisdiction": "US"
+  },
+  "cached_at": "2026-05-10T18:44:19.822712+00:00",
+  "items": [
+    {
+      "title": "Report Fraud",
+      "date": "2026-05-10T18:44:19.821430+00:00",
+      "url": "https://reportfraud.ftc.gov/",
+      "body_snippet": "Report Fraud",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821448+00:00"
+    },
+    {
+      "title": "Get Consumer Alerts",
+      "date": "2026-05-10T18:44:19.821490+00:00",
+      "url": "https://public.govdelivery.com/accounts/USFTCCONSUMER/subscriber/new?topic_id=USFTCCONSUMER_8",
+      "body_snippet": "Get Consumer Alerts",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821493+00:00"
+    },
+    {
+      "title": "Search the Legal Library",
+      "date": "2026-05-10T18:44:19.821526+00:00",
+      "url": "https://www.ftc.gov/legal-library",
+      "body_snippet": "Search the Legal Library",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821528+00:00"
+    },
+    {
+      "title": "Enforcement",
+      "date": "2026-05-10T18:44:19.821682+00:00",
+      "url": "https://www.ftc.gov/enforcement",
+      "body_snippet": "Show/hide Enforcement menu items Enforcement We enforce federal competition and consumer protection laws that prevent anticompetitive, deceptive, and unfair business practices. View Enforcement Search or browse the Legal Library Find legal resources and guidance to understand your business responsibilities and comply with the law. Browse legal resources Search small Search Sections Cases and Proceedings Premerger Notification Program Merger Review Anticompetitive Practices Rulemaking Statutes Ho",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821685+00:00"
+    },
+    {
+      "title": "Cases and Proceedings",
+      "date": "2026-05-10T18:44:19.821723+00:00",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings",
+      "body_snippet": "Cases and Proceedings",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821725+00:00"
+    },
+    {
+      "title": "Premerger Notification Program",
+      "date": "2026-05-10T18:44:19.821762+00:00",
+      "url": "https://www.ftc.gov/enforcement/premerger-notification-program",
+      "body_snippet": "Premerger Notification Program",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821764+00:00"
+    },
+    {
+      "title": "Merger Review",
+      "date": "2026-05-10T18:44:19.821797+00:00",
+      "url": "https://www.ftc.gov/enforcement/merger-review",
+      "body_snippet": "Merger Review",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821800+00:00"
+    },
+    {
+      "title": "Anticompetitive Practices",
+      "date": "2026-05-10T18:44:19.821831+00:00",
+      "url": "https://www.ftc.gov/enforcement/anticompetitive-practices",
+      "body_snippet": "Anticompetitive Practices",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821834+00:00"
+    },
+    {
+      "title": "Rulemaking",
+      "date": "2026-05-10T18:44:19.821864+00:00",
+      "url": "https://www.ftc.gov/enforcement/rulemaking",
+      "body_snippet": "Rulemaking",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821867+00:00"
+    },
+    {
+      "title": "Statutes",
+      "date": "2026-05-10T18:44:19.821925+00:00",
+      "url": "https://www.ftc.gov/legal-library/browse/statutes",
+      "body_snippet": "Statutes",
+      "regulator": "FTC",
+      "jurisdiction": "US",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:19.821964+00:00"
+    }
+  ]
+}

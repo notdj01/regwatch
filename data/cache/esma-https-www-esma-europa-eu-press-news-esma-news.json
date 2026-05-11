@@ -1,0 +1,111 @@
+{
+  "source": {
+    "regulator": "ESMA",
+    "feed_type": "HTML",
+    "url": "https://www.esma.europa.eu/press-news/esma-news",
+    "jurisdiction": "EU"
+  },
+  "cached_at": "2026-05-10T18:44:18.064899+00:00",
+  "items": [
+    {
+      "title": "About ESMA",
+      "date": "2026-05-10T18:44:18.064237+00:00",
+      "url": "https://www.esma.europa.eu/about-esma",
+      "body_snippet": "About ESMA Toggle submenu Governance Structure Toggle submenu Board of Supervisors Management Board Senior Management Joint Committee CCP Supervisory Committee CCP Resolution Committee Joint Monitoring Mechanism Standing Committees SMSG Board of Appeal Ethics and Conflicts of interest Internal Organisation Toggle submenu Strategy and Work Programme Working Methods Diversity, Equity and Inclusion International Cooperation Legal Notice and Data Protection Transparency and Access to Documents Agend",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064276+00:00"
+    },
+    {
+      "title": "Governance Structure",
+      "date": "2026-05-10T18:44:18.064395+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure",
+      "body_snippet": "Governance Structure Toggle submenu Board of Supervisors Management Board Senior Management Joint Committee CCP Supervisory Committee CCP Resolution Committee Joint Monitoring Mechanism Standing Committees SMSG Board of Appeal Ethics and Conflicts of interest",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064398+00:00"
+    },
+    {
+      "title": "Board of Supervisors",
+      "date": "2026-05-10T18:44:18.064438+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/board-of-supervisors",
+      "body_snippet": "Board of Supervisors",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064440+00:00"
+    },
+    {
+      "title": "Management Board",
+      "date": "2026-05-10T18:44:18.064468+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/management-board",
+      "body_snippet": "Management Board",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064470+00:00"
+    },
+    {
+      "title": "Senior Management",
+      "date": "2026-05-10T18:44:18.064495+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/senior-management",
+      "body_snippet": "Senior Management",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064497+00:00"
+    },
+    {
+      "title": "Joint Committee",
+      "date": "2026-05-10T18:44:18.064522+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/joint-committee",
+      "body_snippet": "Joint Committee",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064524+00:00"
+    },
+    {
+      "title": "CCP Supervisory Committee",
+      "date": "2026-05-10T18:44:18.064549+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/ccp-supervisory-committee",
+      "body_snippet": "CCP Supervisory Committee",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064551+00:00"
+    },
+    {
+      "title": "CCP Resolution Committee",
+      "date": "2026-05-10T18:44:18.064575+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/ccp-resolution-committee",
+      "body_snippet": "CCP Resolution Committee",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064577+00:00"
+    },
+    {
+      "title": "Joint Monitoring Mechanism",
+      "date": "2026-05-10T18:44:18.064601+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/joint-monitoring-mechanism",
+      "body_snippet": "Joint Monitoring Mechanism",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064603+00:00"
+    },
+    {
+      "title": "Standing Committees",
+      "date": "2026-05-10T18:44:18.064626+00:00",
+      "url": "https://www.esma.europa.eu/about-esma/governance-structure/standing-committees",
+      "body_snippet": "Standing Committees",
+      "regulator": "ESMA",
+      "jurisdiction": "EU",
+      "type": "UNCLASSIFIED",
+      "fetched_at": "2026-05-10T18:44:18.064628+00:00"
+    }
+  ]
+}

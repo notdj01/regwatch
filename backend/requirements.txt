@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+langgraph
+openai
+httpx
+beautifulsoup4
+sentence-transformers
+faiss-cpu
